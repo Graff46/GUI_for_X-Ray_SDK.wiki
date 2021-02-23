@@ -3,9 +3,7 @@
 **Section** "_paths_":
 
 sdk=[path to folder with executable files Actor Editor and Level Editor]
-
 comp=[path to folder with executable files of compilers (xrLC, xrAI, xrDO)]
-
 lvls =[path to file "game_levels.ltx"]
 ***
 **Section** "_loc_":
